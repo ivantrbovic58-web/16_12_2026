@@ -16,12 +16,12 @@ public class Zadatak {
             boolean Broj = false;
 
             if (znak >= 'a') {
-                if (znak <= 'z') {
+                if (znak <= 'ž') {
                     Slovo = true;
                 }
             }
             if (znak >= 'A') {
-                if (znak <= 'Z') {
+                if (znak <= 'Ž') {
                     Slovo = true;
                 }
             }
